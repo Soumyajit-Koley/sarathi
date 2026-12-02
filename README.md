@@ -49,6 +49,18 @@ npm install
 touch .env
 ```
 
+Now after adding your credential paste the below code into the .env file.
+
+```bash
+GEMINI_API_KEY=YOUR-GEMINI-API-KEY
+PORT=3000
+TWILIO_ACCOUNT_SID=YOUR-TWILIO-ACCOUNT-SID
+TWILIO_AUTH_TOKEN=YOUR-TWILIO-AUTH-TOKEN
+TWILIO_PHONE_NUMBER=YOUR-TWILIO-PHONE-NUMBER
+MY_INDIAN_NUMBER=YOUR-INDIAN-NUMBER
+GEMINI_MODEL=gemini-3.6-flash
+```
+
 #### Terminal 1 — Run the Express Server:
 
 ```bash
